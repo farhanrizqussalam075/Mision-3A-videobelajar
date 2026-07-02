@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videobelajar - Revolusi Pembelajaran</title>
+    <link href="tailwind.min.css" rel="stylesheet">
+    <style>
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-gray-100">
+    <!-- Header -->
+    <header class="bg-white shadow-md py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-bold"><span class="text-yellow-500">video</span><span class="text-red-500">belajar</span></div>
+            <div class="flex items-center space-x-4">
+                <a href="#" class="text-gray-600 hover:text-gray-900">Kategori</a>
+                <img src="Aset/fotoprofil.jpg" alt="Foto profil pengguna" class="w-6 h-6 md:w-8 md:h-8 rounded-lg object-cover cursor-pointer transition-transform duration-200 hover:scale-110 hover:ring-2 hover:ring-yellow-500">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="pt-4 md:pt-6 pb-2 md:pb-4 bg-yellow-50">
+            <div class="container mx-auto px-4">
+                <div class="relative bg-cover bg-center min-h-[400px] md:min-h-[450px] flex items-stretch justify-center text-white rounded-xl shadow-lg overflow-hidden" style="background-image: url('aset/bg-revolusi.png');" aria-label="Hero banner revolusi pembelajaran">
+                    <div class="absolute inset-0 bg-black opacity-50"></div>
+                    <div class="relative z-10 flex items-center justify-center w-full">
+                        <div class="text-center px-4 py-8 md:py-12 max-w-4xl">
+                            <h1 class="text-2xl md:text-4xl lg:text-5xl font-bold mb-4">Revolusi Pembelajaran: Temukan Ilmu Baru melalui Platform Video Interaktif!</h1>
+                            <p class="text-base md:text-lg mb-6">Temukan ilmu baru yang menarik dan mendalam melalui koleksi video pembelajaran berkualitas tinggi. Tidak hanya itu, Anda juga dapat berpartisipasi dalam latihan interaktif yang akan meningkatkan pemahaman Anda.</p>
+                            <button class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full text-base md:text-lg">Temukan Video Course untuk Dipelajari!</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Categories/Highlights Section -->
+        <section class="py-6 md:py-8 bg-yellow-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Koleksi Video Pembelajaran Unggulan</h2>
+                <p class="text-gray-600 mb-8 text-center">Jelajahi Dunia Pengetahuan Melalui Pilihan Kami!</p>
+                <div class="flex flex-wrap justify-center md:justify-start space-x-0 md:space-x-4 mb-8">
+                    <button class="px-6 py-2 rounded-full text-gray-700 bg-gray-200 hover:bg-gray-300 mb-2 md:mb-0">Semua Kelas</button>
+                    <button class="px-6 py-2 rounded-full text-gray-700 hover:bg-gray-300 mb-2 md:mb-0">Pemasaran</button>
+                    <button class="px-6 py-2 rounded-full text-gray-700 hover:bg-gray-300 mb-2 md:mb-0">Desain</button>
+                    <button class="px-6 py-2 rounded-full text-gray-700 hover:bg-gray-300 mb-2 md:mb-0">Pengembangan Diri</button>
+                    <button class="px-6 py-2 rounded-full text-gray-700 hover:bg-gray-300 mb-2 md:mb-0">Bisnis</button>
+                </div>
+
+                <!-- Course Listing (9 courses) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Course Card 1 - Matematika -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-1.jpeg" alt="Thumbnail kursus Matematika Dasar dan Aljabar Linear" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-base md:text-lg mb-2">Matematika Dasar & Aljabar Linear</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Pelajari konsep matematika dari dasar hingga aljabar linear dengan metode praktis dan contoh soal yang mudah dipahami.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-1.jpg" alt="Foto Prof. Andi Pratama" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Prof. Andi Pratama</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★★☆</span>
+                                <span class="text-gray-600 text-sm ml-1">(134)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 250K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 2 - Fotografi -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-2.jpg" alt="Thumbnail kursus Fotografi Digital untuk Pemula" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Fotografi Digital untuk Pemula</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Kuasai teknik fotografi dari komposisi hingga editing, cocok untuk pemula yang ingin menghasilkan foto profesional.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-2.jpg" alt="Foto Carl Johnson" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Carl Johnson</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★★★</span>
+                                <span class="text-gray-600 text-sm ml-1">(87)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 180K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 3 - Excel -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-3.jpg" alt="Thumbnail kursus Microsoft Excel dari Pemula hingga Mahir" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Microsoft Excel: Dari Pemula hingga Mahir</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Pelajari rumus, pivot table, macro, dan dashboard interaktif untuk mengolah data bisnis secara profesional.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-3.jpg" alt="Foto Budi Santoso" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Budi Santoso</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★★☆</span>
+                                <span class="text-gray-600 text-sm ml-1">(156)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 200K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 4 - Full Stack Web Developer -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-4.jpg" alt="Thumbnail kursus Full Stack Web Developer" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Full Stack Web Developer</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Belajar HTML, CSS, JavaScript, React, Node.js, dan database untuk menjadi full stack developer siap kerja.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-4.jpg" alt="Foto Ayu Lestari" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Ayu Lestari</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★★★</span>
+                                <span class="text-gray-600 text-sm ml-1">(192)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 350K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 5 - Photoshop -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-5.jpg" alt="Kursus Adobe Photoshop Desain Grafis Profesional" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Adobe Photoshop: Desain Grafis Profesional</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Pelajari teknik manipulasi foto, tipografi, dan desain visual menggunakan Photoshop dari level dasar hingga advance.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-5.jpg" alt="Foto Sari Indah Permata" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Sari Indah Permata</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★★☆</span>
+                                <span class="text-gray-600 text-sm ml-1">(73)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 220K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 6 - Desain -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-6.jpg" alt="Thumbnail kursus Prinsip Dasar Desain Grafis" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Prinsip Dasar Desain Grafis</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Pahami teori warna, tipografi, layout, dan komposisi visual untuk menciptakan desain yang menarik dan komunikatif.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-6.jpg" alt="Foto Beti Halen" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Beti Halen</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★☆☆</span>
+                                <span class="text-gray-600 text-sm ml-1">(45)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 150K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 7 - Bahasa Inggris -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-7.jfif" alt="Thumbnail kursus Bahasa Inggris untuk Komunikasi Global" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Bahasa Inggris untuk Komunikasi Global</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Tingkatkan kemampuan speaking, listening, grammar, dan writing untuk percakapan sehari-hari maupun profesional.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-7.jpg" alt="Foto Linda Kusuma" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Linda Kusuma</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★★★</span>
+                                <span class="text-gray-600 text-sm ml-1">(178)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 300K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 8 - Bahasa Jepang -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-8.jpg" alt="Thumbnail kursus Bahasa Jepang dari Nol sampai Lancar" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Bahasa Jepang: Dari Nol sampai Lancar</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Pelajari huruf hiragana, katakana, kanji, serta tata bahasa Jepang untuk percakapan sehari-hari dan persiapan JLPT.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-8.jpg" alt="Foto Takashi Yamamoto" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Takashi Yamamoto</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★★☆</span>
+                                <span class="text-gray-600 text-sm ml-1">(65)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 280K</p>
+                        </div>
+                    </div>
+                    <!-- Course Card 9 - Bahasa Mandarin -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="aset/card-9.jpg" alt="Thumbnail kursus Bahasa Mandarin Kuasai HSK dengan Mudah" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg mb-2">Bahasa Mandarin: Kuasai HSK dengan Mudah</h3>
+                            <p class="text-gray-600 text-sm mb-2 line-clamp-2">Belajar kosakata, nada, dan karakter Mandarin secara bertahap untuk persiapan ujian HSK level 1 sampai 4.</p>
+                            <div class="flex items-center mb-2">
+                                <img src="Aset/pp-9.jpg" alt="Foto Mei Ling Huang" class="w-6 h-6 rounded-lg object-cover mr-2">
+                                <span class="text-gray-700 text-sm">Mei Ling Huang</span>
+                            </div>
+                            <div class="flex items-center mb-4">
+                                <span class="text-yellow-500 text-sm">★★★☆☆</span>
+                                <span class="text-gray-600 text-sm ml-1">(112)</span>
+                            </div>
+                            <p class="text-green-600 font-bold text-xl">Rp 260K</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="py-6 md:py-8 bg-yellow-50">
+            <div class="container mx-auto px-4">
+                <div class="relative bg-cover bg-center py-12 md:py-16 flex items-center justify-center text-white rounded-xl shadow-lg overflow-hidden" style="background-image: url('Aset/newsletter.jpg');" aria-label="Newsletter subscription section">
+                    <div class="absolute inset-0 bg-black opacity-50"></div>
+                    <div class="relative z-10 w-full">
+                        <div class="text-center px-4 py-8 max-w-4xl mx-auto">
+                            <p class="text-sm uppercase tracking-widest mb-2">Newsletter</p>
+                            <h2 class="text-2xl md:text-3xl font-bold mb-4">Mau Belajar Lebih Banyak?</h2>
+                            <p class="text-base md:text-lg mb-6">Daftarkan dirimu untuk mendapatkan informasi terbaru dan penawaran spesial dari program-program terbaik hariesok.id</p>
+                            <div class="flex flex-col md:flex-row justify-center items-center space-y-3 md:space-y-0 md:space-x-3">
+                                <label for="newsletter-email" class="sr-only">Alamat Email untuk Newsletter</label>
+                                <input type="email" id="newsletter-email" placeholder="Masukkan Emailmu" class="px-4 py-2 md:py-3 rounded-full w-full md:w-64 text-gray-800 focus:outline-none">
+                                <button class="bg-yellow-500 hover:bg-yellow-600 text-white px-5 py-2 md:py-3 rounded-full w-full md:w-auto">Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white text-gray-800 py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-8">
+            <div class="-mt-1">
+                <div class="text-2xl font-bold mb-4"><span class="text-yellow-500">video</span><span class="text-red-500">belajar</span></div>
+                <p class="font-bold text-sm mb-2">Gali Potensi Anda Melalui Pembelajaran Video di hariesok.id!</p>
+                <p class="text-sm">Jl. Usman Effendi No. 50 Lowokwaru, Malang</p>
+                <p class="text-sm">+62-877-7123-1234</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">Kategori</h4>
+                <ul>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Bisnis & Teknologi</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Pemasaran</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Manajemen Bisnis</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Pengembangan Diri</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Desain</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">Perusahaan</h4>
+                <ul>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Tentang Kami</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">FAQ</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Kebijakan Privasi</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Ketentuan Layanan</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Bantuan</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">Komunitas</h4>
+                <ul>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Tips Sukses</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 text-sm">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-8 border-t border-gray-300 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
+            <p>&copy; 2023 Gerobak Sayur All Rights Reserved.</p>
+            <div class="flex space-x-4 mt-4 md:mt-0">
+                <a href="#" class="hover:text-gray-600"><img src="Aset/linkedin.png" alt="LinkedIn" class="w-6 h-6"></a>
+                <a href="#" class="hover:text-gray-600"><img src="Aset/instagram.png" alt="Instagram" class="w-6 h-6"></a>
+                <a href="#" class="hover:text-gray-600"><img src="Aset/facebook.png" alt="Facebook" class="w-6 h-6"></a>
+                <a href="#" class="hover:text-gray-600"><img src="Aset/twitter.png" alt="Twitter" class="w-6 h-6"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
